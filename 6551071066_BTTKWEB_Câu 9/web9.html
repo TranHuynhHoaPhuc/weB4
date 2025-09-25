@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>Đăng ký du lịch</title>
+</head>
+<body>
+  <form 
+    onsubmit="
+      document.getElementById('ketqua').innerHTML = 'Bạn đã đăng ký thành công!!!';
+      return false;
+    "
+  >
+    <table border="1" align="center" cellpadding="5" cellspacing="0" bgcolor="#FFFFCC" width="600">
+      <tr>
+        <th colspan="2" style="color:blue; font-size:24px;">Đăng ký du lịch</th>
+      </tr>
+      <tr>
+        <td>Họ và tên</td>
+        <td><input type="text" size="40" value="Pham Ngoc Cẩm Đào"></td>
+      </tr>
+      <tr>
+        <td>Địa chỉ</td>
+        <td><input type="text" size="40" value="227 Nguyễn Văn Cừ"></td>
+      </tr>
+      <tr>
+        <td>Điện thoại</td>
+        <td><input type="text" value="8351056"></td>
+      </tr>
+      <tr>
+        <td>Khách Việt Nam</td>
+        <td><input type="checkbox" checked></td>
+      </tr>
+      <tr>
+        <td>Chọn tour</td>
+        <td>
+          <select>
+            <option>Buôn mê thuột - Gia lai - Kontum</option>
+            <option>Đà Lạt - Nha Trang</option>
+            <option>Hà Nội - Hạ Long</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Phương tiện</td>
+        <td>
+          <input type="radio" name="pt"> Máy bay
+          <input type="radio" name="pt" checked> Xe ô tô
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <i>Số lượng đoàn khách</i><br>
+          Người lớn: <input type="text" size="5" value="6">
+          &nbsp;&nbsp;
+          Trẻ em: <input type="text" size="5" value="4">
+        </td>
+      </tr>
+      <tr>
+        <td>Ghi chú thêm</td>
+        <td>
+          <textarea rows="3" cols="40">Có 2 trẻ em dưới 6 tuổi&#10;Có 2 người ăn chay</textarea>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Đồng ý">
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center" style="color:orange;" id="ketqua"></td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
